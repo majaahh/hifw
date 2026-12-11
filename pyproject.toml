@@ -1,0 +1,31 @@
+# SPDX-FileCopyrightText: 2026 Maja Błaszczak
+# SPDX-License-Identifier: GPL-3.0
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hifw"
+version = "1.0.0"
+description = "Stock Huawei Firmware Downloader"
+requires-python = ">=3.9"
+license = "GPL-3.0"
+license-files = ["LICENSE"]
+
+[project.scripts]
+hifw = "hifw.cli:main"
+
+[tool.setuptools]
+packages = ["hifw"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.pylint."messages control"]
+disable = ["missing-module-docstring", "missing-class-docstring", "missing-function-docstring"]

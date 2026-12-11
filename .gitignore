@@ -1,0 +1,14 @@
+# SPDX-FileCopyrightText: 2026 Maja Błaszczak
+# SPDX-License-Identifier: GPL-3.0
+
+*.APP
+*.bin
+*.egg-info/
+*.img
+*.tag
+*.zip
+/.venv/
+/build/
+/dist/
+META-INF
+__pycache__/
